@@ -1,13 +1,13 @@
 {
- "tag_name": "v1.25",
- "name": "BCS Prostuti v1.25",
- "body": "- Vocabulary cards: each word shows Meaning, বাংলা, Synonyms, Antonyms and Example on separate rows; tap a word to open the rest in a framed panel. Bottom bar: new Notes tab (Study Notes + Quotes), Mistakes moved to the top of Exams, slimmer Exams screen. You now get a notification with the GitHub link when a new app version is out.",
- "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.25",
+ "tag_name": "v1.26",
+ "name": "BCS Prostuti v1.26",
+ "body": "- Idioms now use the same card as words: Meaning, বাংলা, Note and Example on separate rows.",
+ "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.26",
  "assets": [
   {
-   "name": "bcs-prostuti-v1.25.apk",
-   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.25/bcs-prostuti-v1.25.apk",
-   "size": 18731958
+   "name": "bcs-prostuti-v1.26.apk",
+   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.26/bcs-prostuti-v1.26.apk",
+   "size": 18731998
   }
  ]
 }
