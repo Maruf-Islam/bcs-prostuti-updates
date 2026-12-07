@@ -1,13 +1,13 @@
 {
- "tag_name": "v1.29",
- "name": "BCS Prostuti v1.29",
- "body": "- The app now remembers which days you opened it, for the streak heatmap on the web version (Progress).",
- "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.29",
+ "tag_name": "v1.30",
+ "name": "BCS Prostuti v1.30",
+ "body": "- Flashcards for words and idioms now show the card rows on the back (Meaning, বাংলা, Synonyms / Note, Example).",
+ "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.30",
  "assets": [
   {
-   "name": "bcs-prostuti-v1.29.apk",
-   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.29/bcs-prostuti-v1.29.apk",
-   "size": 18732158
+   "name": "bcs-prostuti-v1.30.apk",
+   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.30/bcs-prostuti-v1.30.apk",
+   "size": 18748586
   }
  ]
 }
