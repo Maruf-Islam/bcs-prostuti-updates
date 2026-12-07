@@ -1,13 +1,13 @@
 {
- "tag_name": "v1.26",
- "name": "BCS Prostuti v1.26",
- "body": "- Idioms now use the same card as words: Meaning, বাংলা, Note and Example on separate rows.",
- "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.26",
+ "tag_name": "v1.27",
+ "name": "BCS Prostuti v1.27",
+ "body": "- Restoring a backup made by the new web version keeps your questions, notes and sync state; every restore first saves a safety copy.",
+ "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.27",
  "assets": [
   {
-   "name": "bcs-prostuti-v1.26.apk",
-   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.26/bcs-prostuti-v1.26.apk",
-   "size": 18731998
+   "name": "bcs-prostuti-v1.27.apk",
+   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.27/bcs-prostuti-v1.27.apk",
+   "size": 18732074
   }
  ]
 }
