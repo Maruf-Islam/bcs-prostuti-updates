@@ -1,13 +1,13 @@
 {
- "tag_name": "v1.30",
- "name": "BCS Prostuti v1.30",
- "body": "- Flashcards for words and idioms now show the card rows on the back (Meaning, বাংলা, Synonyms / Note, Example).",
- "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.30",
+ "tag_name": "v1.31",
+ "name": "BCS Prostuti v1.31",
+ "body": "- 722 more Petrobangla / power-sector exam questions (16 exams, 2016–2024), each with an explanation; 26 questions you corrected in the app are now fixed for everyone.",
+ "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.31",
  "assets": [
   {
-   "name": "bcs-prostuti-v1.30.apk",
-   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.30/bcs-prostuti-v1.30.apk",
-   "size": 18748586
+   "name": "bcs-prostuti-v1.31.apk",
+   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.31/bcs-prostuti-v1.31.apk",
+   "size": 18912015
   }
  ]
 }
