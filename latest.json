@@ -1,13 +1,13 @@
 {
- "tag_name": "v1.28",
- "name": "BCS Prostuti v1.28",
- "body": "- Restoring a web backup also brings over the questions you mastered on the web.",
- "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.28",
+ "tag_name": "v1.29",
+ "name": "BCS Prostuti v1.29",
+ "body": "- The app now remembers which days you opened it, for the streak heatmap on the web version (Progress).",
+ "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.29",
  "assets": [
   {
-   "name": "bcs-prostuti-v1.28.apk",
-   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.28/bcs-prostuti-v1.28.apk",
-   "size": 18732110
+   "name": "bcs-prostuti-v1.29.apk",
+   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.29/bcs-prostuti-v1.29.apk",
+   "size": 18732158
   }
  ]
 }
