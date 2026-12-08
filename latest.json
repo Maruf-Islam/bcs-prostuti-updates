@@ -1,13 +1,13 @@
 {
- "tag_name": "v1.32",
- "name": "BCS Prostuti v1.32",
- "body": "- Interactive notes save their progress more reliably (some buttons stopped halfway because the app did not answer the way NotebookLM notes expect).",
- "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.32",
+ "tag_name": "v1.33",
+ "name": "BCS Prostuti v1.33",
+ "body": "- Web: write your own notes (rich text: headings, bold, lists, highlight, links) and edit notes — rename, change subject, edit text, share, delete, or hide library notes (Notes → + New note / Edit).",
+ "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.33",
  "assets": [
   {
-   "name": "bcs-prostuti-v1.32.apk",
-   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.32/bcs-prostuti-v1.32.apk",
-   "size": 18912091
+   "name": "bcs-prostuti-v1.33.apk",
+   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.33/bcs-prostuti-v1.33.apk",
+   "size": 18912207
   }
  ]
 }
