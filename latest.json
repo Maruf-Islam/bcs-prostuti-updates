@@ -1,13 +1,13 @@
 {
- "tag_name": "v1.33",
- "name": "BCS Prostuti v1.33",
- "body": "- Web: write your own notes (rich text: headings, bold, lists, highlight, links) and edit notes — rename, change subject, edit text, share, delete, or hide library notes (Notes → + New note / Edit).",
- "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.33",
+ "tag_name": "v1.34",
+ "name": "BCS Prostuti v1.34",
+ "body": "- Weekly PDF export of your memorizing items, with a new card-style theme.",
+ "html_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/tag/v1.34",
  "assets": [
   {
-   "name": "bcs-prostuti-v1.33.apk",
-   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.33/bcs-prostuti-v1.33.apk",
-   "size": 18912207
+   "name": "bcs-prostuti-v1.34.apk",
+   "browser_download_url": "https://github.com/Maruf-Islam/bcs-prostuti-updates/releases/download/v1.34/bcs-prostuti-v1.34.apk",
+   "size": 19043327
   }
  ]
 }
